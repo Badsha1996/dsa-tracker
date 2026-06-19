@@ -1,6 +1,6 @@
 import { MongoClient } from 'mongodb';
 
-const uri = process.env.NEXT_PUBLIC_DB_URL || '';
+const uri = process.env.NEXT_PUBLIC_DB_URL || process.env.MONGODB_URI || '';
 if (!uri) {
   throw new Error('Please add your Mongo URI to .env');
 }
