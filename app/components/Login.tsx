@@ -219,6 +219,18 @@ export default function Login({ onLogin }: LoginProps) {
           >
             {loading ? "Verifying..." : "Sign In →"}
           </button>
+
+          <div>
+            <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+              Username : Gourav
+            </span>
+          </div>
+
+          <div>
+            <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+              Password : Gourav@456 for Guest User
+            </span>
+          </div>
         </div>
       </div>
     </div>
